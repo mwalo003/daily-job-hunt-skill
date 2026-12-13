@@ -1,0 +1,13 @@
+[
+  {
+    "folder": "01 Example Ltd - Regional Sales Manager",
+    "short": "Example Ltd",
+    "company": "Example Ltd",
+    "role": "Regional Sales Manager",
+    "headline": "Regional Sales Leader | Field Teams, Dealers and Distribution",
+    "profile": "Write 3–4 plain sentences here, tailored to the advert, using only facts from profile-facts.md.",
+    "skills": ["Regional sales planning", "Team coaching", "Dealer management", "Sales reporting in Excel"],
+    "letter": "First paragraph: the role and why it fits.\n\nSecond paragraph: your strongest matching result, with a number.\n\nThird paragraph: one honest line on any gap, and how you would close it.\n\nClose: ask for a conversation.",
+    "emailLine": "One sentence on why you fit this role."
+  }
+]

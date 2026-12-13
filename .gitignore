@@ -1,0 +1,11 @@
+# Personal files — never commit these
+job-kit/profile-facts.md
+job-kit/targets.md
+job-kit/applications-log.md
+job-kit/cv-generator/content.js
+
+# Generated output and dependencies
+node_modules/
+job-kit/test-output/
+*.docx
+*.pdf

@@ -1,0 +1,14 @@
+{
+  "name": "job-hunt-cv-generator",
+  "version": "1.0.0",
+  "description": "Makes a tailored CV, cover letter and application email (.docx) per job from content.js",
+  "main": "make.js",
+  "scripts": {
+    "example": "node make.js example-jobs.json ../test-output"
+  },
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "docx": "^9.16.2"
+  }
+}
